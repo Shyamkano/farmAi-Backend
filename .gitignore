@@ -3,3 +3,34 @@ __pycache__/
 *.pyc
 *.pyo
 .pytest_cache/
+# Virtual Environments
+myenv/
+venv/
+.venv/
+env/
+Models/myenv/
+
+# Node & Expo
+node_modules/
+.expo/
+dist/
+web-build/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment Secrets
+.env
+.env.local
+
+# Large training datasets (models are kept in Models/*.pkl / .tflite)
+*.zip
+*.tar.gz
+Models/Disease Detection/dataset/
+
+# OS
+.DS_Store
+Thumbs.db
